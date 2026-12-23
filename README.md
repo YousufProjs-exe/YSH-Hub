@@ -10,8 +10,9 @@ I'm making the Hub from scratch in EasyEDA, so this project is also a way for me
 
 ## Project Files
 
--  — Schematic
-- PCB_PCB_YSH-Hub_2026-11-04.json [PCB](./PCB_PCB_YSH-Hub_2026-11-04.json) — PCB design
+- [SCH](./YSH-Hub/YSH_HUB.kicad_sch) — Schematic File 
+- [PCB](./YSH-Hub/YSH_HUB.kicad_pcb) — PCB File
+- [Gerber Folder](./production) 
 
 ## Build using 
 
