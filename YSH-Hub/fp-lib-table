@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "YSH_HUB-import-fps") (type "KiCad") (uri "${KIPRJMOD}/YSH_HUB-import-fps.pretty") (options "kicad_import_cache=1") (descr ""))
+)
